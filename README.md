@@ -1,4 +1,4 @@
-# Advanced Calculator Project
+# Advanced Smart Calculator Project
 
 A simple calculator application developed using Python.
 
