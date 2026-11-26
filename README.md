@@ -1,8 +1,9 @@
-# Calculator Project
+# Advanced Calculator Project
 
 A simple calculator application developed using Python.
 
 Features
+
 - Addition
 - Subtraction
 - Multiplication
@@ -10,6 +11,7 @@ Features
 - Division by zero handling
 
 Technologies Used
+
 - Python
 - Git
 - GitHub
